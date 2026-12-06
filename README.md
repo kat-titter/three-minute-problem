@@ -39,3 +39,7 @@ illustrative models, not patient data. The effigy glyph is an original drawing, 
 This is harm-reduction education, not medical advice. If someone is unresponsive, call 911.
 
 Kat Titterton, San Francisco.
+
+## History
+
+Commit messages were reworded on 2026-12-06 to describe the changes only; the files at every commit are unchanged.
