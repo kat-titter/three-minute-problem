@@ -908,7 +908,7 @@ svg.lock{display:block;max-width:100%;height:auto}
     for(let r=120;r<=200;r+=16){const [x1,y1]=pol(2,r),[x2,y2]=pol(10,r);BG(g,'path',{d:`M${x1.toFixed(1)} ${y1.toFixed(1)} A${r} ${r} 0 1 1 ${x2.toFixed(1)} ${y2.toFixed(1)}`,fill:'none',stroke:r===120?C.gray2:C.gray,'stroke-width':r===120?4:2});}
     [2,3,4,5,6,7,8,9,10].forEach(h=>{const [x1,y1]=pol(h,120),[x2,y2]=pol(h,200);BG(g,'path',{d:`M${x1} ${y1} L${x2} ${y2}`,stroke:C.gray,'stroke-width':2});});
     E(g,'circle',{cx,cy,r:7,fill:C.ink});T(g,cx+12,cy+5,'the Man',{'font-size':16,fill:C.ink});
-    // the four known Narcan locations share one mark: three medical stations and Rampart, the field hospital (Kat, 2026-11-08)
+    // the four known Narcan locations share one mark: three medical stations and Rampart, the field hospital
     [[3,'ESD 3:00',22,-8,'start',160],[9,'ESD 9:00',-22,-8,'end',160],[6,'Center Camp',0,-26,'middle',132],[5.1,'Rampart',18,8,'start',150]].forEach(([h,n,dx,dy,an,r])=>{const [x,y]=pol(h,r);
       BG(g,'circle',{cx:x,cy:y,r:16,fill:C.pale});BG(g,'rect',{x:x-8,y:y-8,width:16,height:16,rx:3,fill:C.red});BG(g,'path',{d:`M${x} ${y-5} V${y+5} M${x-5} ${y} H${x+5}`,stroke:'#fff','stroke-width':2.4});
       T(g,x+dx,y+dy+(an==='middle'?0:4),n,{'text-anchor':an,'font-size':16,fill:C.ink,'font-weight':500});});
